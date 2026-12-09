@@ -53,15 +53,7 @@ ITAgent is a local Web and CLI application that uses synthetic enterprise docume
 ## Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-244A76?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-244A76?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Transformers-244A76?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face Transformers" />
-  <img src="https://img.shields.io/badge/ROCm-244A76?style=for-the-badge&amp;logo=amd&amp;logoColor=white" alt="AMD ROCm" />
-  <br />
-  <img src="https://img.shields.io/badge/LangGraph-14645F?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/MCP-14645F?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/SQLite-14645F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Linux-14645F?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
+  <img src="./assets/tech-stack.png" width="401" alt="Python, PyTorch, Hugging Face Transformers, AMD ROCm, LangGraph, Model Context Protocol, SQLite, and Linux" />
 </p>
 
 ## Contribution Snake
