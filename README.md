@@ -2,18 +2,31 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:111B36,58:244A76,100:127D78&amp;height=135&amp;section=header&amp;text=Lingnian&amp;fontSize=54&amp;fontColor=ffffff&amp;fontAlignY=51" alt="Lingnian" width="100%" />
 </p>
 
-<h1 align="center">LLM Experimentation &amp; Data Engineering</h1>
+<h1 align="center">LLM Agents &amp; Applied AI Engineering</h1>
 
 <p align="center">
-  <strong>Long-Context Evaluation · Multimodal Test Data · Single-GPU Fine-Tuning</strong>
+  <strong>Agent Workflows · Retrieval &amp; Evaluation · Model Fine-Tuning</strong>
 </p>
 
 <p align="center">
+  <a href="#itagent">ITAgent</a> ·
   <a href="#selected-work">Selected work</a> ·
   <a href="https://github.com/lingnianzero?tab=repositories">All repositories</a>
 </p>
 
-I build tooling for LLM experiments, with a focus on constructing long-context test inputs and adapting models on a single GPU. My public work covers synthetic dialogue generation, matched image conditions for multimodal evaluation, and parameter-efficient fine-tuning on AMD ROCm.
+I build LLM applications and the tools to evaluate them. My work covers evidence-grounded agents, long-context multimodal test data, and parameter-efficient model adaptation on AMD ROCm.
+
+## ITAgent
+
+**An IT service desk agent with evidence-grounded troubleshooting and recoverable ticket submission.**
+
+ITAgent is a local Web and CLI application that uses synthetic enterprise documentation to demonstrate multi-turn support for VPN, account access, and software permissions. It preserves task context across restarts and shows which tools and sources informed each decision.
+
+- **Retrieval and tool use.** Combines hybrid search with local BGE embeddings and uses separate MCP services to look up knowledge and query service status.
+- **User-confirmed ticketing.** Drafts tickets for user review. After confirmation, a LangGraph workflow and an idempotency ledger in SQLite can recover the original ticket if the submission response is lost.
+- **End-to-end verification.** The documented Web acceptance run passed **11 of 11 scenarios across 44 turns**, using a live LLM, local BGE embeddings, and stdio MCP services.
+
+[Repository](https://github.com/lingnianzero/ITAgent) · [One-minute demo](https://github.com/lingnianzero/ITAgent/blob/main/docs/assets/vpn-demo.mp4) · [Architecture](https://github.com/lingnianzero/ITAgent/blob/main/docs/architecture.md) · [Verification](https://github.com/lingnianzero/ITAgent/blob/main/docs/verification.md)
 
 ## Selected Work
 
