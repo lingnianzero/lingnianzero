@@ -11,6 +11,7 @@
 <p align="center">
   <a href="#itagent">ITAgent</a> ·
   <a href="#selected-work">Selected work</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
   <a href="https://github.com/lingnianzero?tab=repositories">All repositories</a>
 </p>
 
@@ -48,6 +49,20 @@ ITAgent is a local Web and CLI application that uses synthetic enterprise docume
 - On the documented **400-example emotion classification test split**, accuracy rose from **62.5% to 91.5%** and macro F1 from **0.482 to 0.864** after fine-tuning.
 
 [Read the experiment notes (中文)](https://github.com/lingnianzero/Hello-ROCm/blob/main/%E6%A8%A1%E5%9E%8B%E5%BE%AE%E8%B0%83.md)
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-244A76?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-244A76?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Transformers-244A76?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face Transformers" />
+  <img src="https://img.shields.io/badge/ROCm-244A76?style=for-the-badge&amp;logo=amd&amp;logoColor=white" alt="AMD ROCm" />
+  <br />
+  <img src="https://img.shields.io/badge/LangGraph-14645F?style=for-the-badge&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-14645F?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/SQLite-14645F?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Linux-14645F?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
+</p>
 
 ## Contribution Snake
 
