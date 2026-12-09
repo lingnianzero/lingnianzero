@@ -48,3 +48,13 @@ ITAgent is a local Web and CLI application that uses synthetic enterprise docume
 - On the documented **400-example emotion classification test split**, accuracy rose from **62.5% to 91.5%** and macro F1 from **0.482 to 0.864** after fine-tuning.
 
 [Read the experiment notes (中文)](https://github.com/lingnianzero/Hello-ROCm/blob/main/%E6%A8%A1%E5%9E%8B%E5%BE%AE%E8%B0%83.md)
+
+## Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lingnianzero/lingnianzero/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lingnianzero/lingnianzero/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/lingnianzero/lingnianzero/output/github-contribution-grid-snake.svg" alt="Animated snake traversing Lingnian's GitHub contribution calendar over the past year" width="100%" />
+  </picture>
+</p>
